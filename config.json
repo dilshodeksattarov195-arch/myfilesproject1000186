@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerpecrypt",
+        "uuid": 1789320,
+        "checksum": "0ikqsn"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
